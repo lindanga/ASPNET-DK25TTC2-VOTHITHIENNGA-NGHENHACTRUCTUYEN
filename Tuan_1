@@ -1,0 +1,36 @@
+# BÁO CÁO TIẾN ĐỘ ĐỒ ÁN - TUẦN 1
+
+- [cite_start]**Khoa**: Kỹ thuật và Công nghệ [cite: 572]
+- [cite_start]**Bộ môn**: Công nghệ Thông tin [cite: 573]
+- **Thời gian thực hiện**: 22/06/2026 - 28/06/2026
+- **Giai đoạn**: Giai đoạn chuẩn bị và nghiên cứu lý thuyết cơ sở
+- [cite_start]**Tên đề tài**: Xây dựng website Nghe nhạc trực tuyến trên nền tảng ASP.NET [cite: 576]
+- **Giảng viên hướng dẫn**: ThS. [cite_start]Đoàn Phước Miền [cite: 577, 596]
+
+---
+
+## 1. Nội dung công việc
+* [cite_start]Xác định lý do chọn đề tài xuất phát từ nhu cầu giải trí, giảm thiểu áp lực cuộc sống bằng âm nhạc ngày càng tăng cao trong xã hội hiện đại[cite: 589, 591].
+* [cite_start]Nghiên cứu và xác định rõ mục tiêu, đối tượng sử dụng của hệ thống bao gồm hai nhóm chính là người quản lý và người nghe nhạc[cite: 740, 927].
+* [cite_start]Tìm hiểu tổng quan về kiến trúc mô hình MVC (Model-View-Controller) và cơ chế tách biệt giữa lớp logic nghiệp vụ với lớp hiển thị dữ liệu[cite: 874, 876].
+* [cite_start]Nghiên cứu lý thuyết nền tảng của .NET Framework, cấu trúc hệ thống quản lý bộ nhớ và các thành phần hỗ trợ phát triển website giải trí[cite: 878, 879, 881].
+* [cite_start]Khảo sát các ngôn ngữ bổ trợ front-end cốt lõi bao gồm cấu trúc siêu văn bản của HTML [cite: 776][cite_start], các thuộc tính định dạng giao diện chi tiết của CSS [cite: 799, 807] [cite_start]và lập trình kịch bản tạo tính năng động tương tác của JavaScript[cite: 817, 818].
+* [cite_start]Nghiên cứu cách áp dụng các bộ công cụ mã nguồn mở như framework Bootstrap để tối ưu hóa thời gian thiết kế giao diện [cite: 809, 810] [cite_start]và thư viện jQuery nhằm đơn giản hóa việc duyệt tài liệu HTML cũng như xử lý sự kiện[cite: 837, 839].
+
+## 2. Tài liệu liên quan
+* [cite_start]Các đầu sách giáo trình chuyên ngành lập trình và thiết kế hệ thống[cite: 594, 595]:
+    * [cite_start]Giáo trình thiết kế web [cite: 1120] [cite_start]và giáo trình lập trình website với nền tảng ASP.NET[cite: 1123].
+    * [cite_start]Chuỗi sách nghiên cứu về ngôn ngữ C# căn bản, .NET Framework cùng kỹ thuật xây dựng giao diện người dùng[cite: 1114, 1115, 1116].
+    * [cite_start]Tài liệu chuyên sâu về định kiểu cấu trúc và thiết kế phong cách web với CSS[cite: 1122].
+* Khóa học lập trình ASP.NET MVC (TEDU) và hệ thống tài liệu hướng dẫn trực tuyến.
+* [cite_start]Mã nguồn giao diện Template Bootstrap mẫu (SB Admin 2) cùng các thư viện bổ trợ font-awesome và Datatable[cite: 899].
+
+## 3. Khó khăn gặp phải
+* [cite_start]Quá trình hệ thống hóa và làm quen với luồng hoạt động tuần tự, tương tác phức tạp giữa Browser, Controller, Model và cơ sở dữ liệu trong mô hình MVC còn gặp nhiều bỡ ngỡ[cite: 903, 904, 909].
+* [cite_start]Gặp một số trở ngại khi thiết lập, cấu hình và đồng bộ hóa môi trường chạy .NET Framework phù hợp với hệ điều hành của máy tính cá nhân[cite: 878, 893].
+* [cite_start]Việc phân tách mã nguồn hiển thị và mã nguồn xử lý định dạng giao diện sao cho tối ưu, loại bỏ hoàn toàn các đoạn code trùng lặp đòi hỏi tính cẩn thận cao[cite: 759, 803, 805].
+
+## 4. Kết quả đạt được
+* Hoàn thành việc xây dựng và thông qua đề cương chi tiết cho toàn bộ nội dung nghiên cứu của đồ án.
+* [cite_start]Hoàn thiện xong nội dung Chương 1 (Tổng quan về bài toán khảo sát, chức năng và nhiệm vụ dự kiến của hệ thống)[cite: 607, 707, 718].
+* [cite_start]Tổng hợp và viết xong phần cơ sở lý luận cốt lõi bao gồm các lý thuyết về Visual Studio, HTML, CSS, .NET Framework và mô hình MVC để đưa vào báo cáo chính thức[cite: 614, 742].
